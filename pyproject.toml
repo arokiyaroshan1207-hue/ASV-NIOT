@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maatas-multi-asv"
+version = "1.0.0"
+description = "MAATAS Cooperative Multi-ASV System for Submerged Magnetic Target Search (NIOT NSCOT 2026)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0.0",
+    "pandas>=2.0.0",
+    "matplotlib>=3.8.0",
+    "opencv-python>=4.8.0",
+    "pillow>=10.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

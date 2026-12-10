@@ -1,0 +1,123 @@
+[
+  {
+    "sender_id": "ASV-1",
+    "packet_type": "CANDIDATE_ANOMALY",
+    "timestamp_s": 144.0,
+    "x_m": 185.82807908690214,
+    "y_m": 16.09633639115922,
+    "anomaly_nt": 33.918209119736275,
+    "battery_v": 25.149975036855054,
+    "candidate_id": "ASV-1-144",
+    "note": "Candidate anomaly detected; requesting cooperative verification"
+  },
+  {
+    "sender_id": "ASV-2",
+    "packet_type": "VERIFY_REJECTED",
+    "timestamp_s": 144.0,
+    "x_m": 200.96293676749332,
+    "y_m": 15.880324901885471,
+    "anomaly_nt": 1.0689528187940596,
+    "battery_v": 25.149975036855054,
+    "candidate_id": "ASV-1-144",
+    "note": "False positive rejected upon re-measurement"
+  },
+  {
+    "sender_id": "ASV-2",
+    "packet_type": "CANDIDATE_ANOMALY",
+    "timestamp_s": 1821.0,
+    "x_m": 509.7742978840208,
+    "y_m": 262.6165225291904,
+    "anomaly_nt": 23.274216739242547,
+    "battery_v": 24.567119502457174,
+    "candidate_id": "ASV-2-1821",
+    "note": "Candidate anomaly detected; requesting cooperative verification"
+  },
+  {
+    "sender_id": "ASV-2",
+    "packet_type": "CANDIDATE_ANOMALY",
+    "timestamp_s": 1847.0,
+    "x_m": 478.5776976437371,
+    "y_m": 263.0771019988778,
+    "anomaly_nt": 24.314840796265344,
+    "battery_v": 24.558087217444893,
+    "candidate_id": "ASV-2-1847",
+    "note": "Candidate anomaly detected; requesting cooperative verification"
+  },
+  {
+    "sender_id": "ASV-3",
+    "packet_type": "VERIFY_REJECTED",
+    "timestamp_s": 2038.0,
+    "x_m": 522.0802682277597,
+    "y_m": 260.8480245791678,
+    "anomaly_nt": 11.300352300640952,
+    "battery_v": 24.432734023341744,
+    "candidate_id": "ASV-2-1821",
+    "note": "False positive rejected upon re-measurement"
+  },
+  {
+    "sender_id": "ASV-2",
+    "packet_type": "CANDIDATE_ANOMALY",
+    "timestamp_s": 2106.0,
+    "x_m": 487.8259636314514,
+    "y_m": 312.5810933402649,
+    "anomaly_nt": 22.739863527880516,
+    "battery_v": 24.468111762899465,
+    "candidate_id": "ASV-2-2106",
+    "note": "Candidate anomaly detected; requesting cooperative verification"
+  },
+  {
+    "sender_id": "ASV-1",
+    "packet_type": "VERIFY_REJECTED",
+    "timestamp_s": 2171.0,
+    "x_m": 474.6297575541877,
+    "y_m": 310.66297459421986,
+    "anomaly_nt": 15.123270996817155,
+    "battery_v": 24.369048740786482,
+    "candidate_id": "ASV-2-2106",
+    "note": "False positive rejected upon re-measurement"
+  },
+  {
+    "sender_id": "ASV-3",
+    "packet_type": "CANDIDATE_ANOMALY",
+    "timestamp_s": 2171.0,
+    "x_m": 515.3508784839961,
+    "y_m": 298.75009014984323,
+    "anomaly_nt": 23.076968020970526,
+    "battery_v": 24.36850243857518,
+    "candidate_id": "ASV-3-2171",
+    "note": "Candidate anomaly detected; requesting cooperative verification"
+  },
+  {
+    "sender_id": "ASV-1",
+    "packet_type": "TARGET_CONFIRMED",
+    "timestamp_s": 2191.0,
+    "x_m": 503.20563128731743,
+    "y_m": 302.2222062181925,
+    "anomaly_nt": 29.116520078059693,
+    "battery_v": 24.35663780712555,
+    "candidate_id": "ASV-3-2171",
+    "note": "Target corroborated by secondary ASV"
+  },
+  {
+    "sender_id": "ASV-1",
+    "packet_type": "CANDIDATE_ANOMALY",
+    "timestamp_s": 2192.0,
+    "x_m": 503.20563128731743,
+    "y_m": 302.2222062181925,
+    "anomaly_nt": 29.930258208551095,
+    "battery_v": 24.356017260442506,
+    "candidate_id": "ASV-1-2192",
+    "note": "Candidate anomaly detected; requesting cooperative verification"
+  },
+  {
+    "sender_id": "ASV-2",
+    "packet_type": "VERIFY_REJECTED",
+    "timestamp_s": 2208.0,
+    "x_m": 515.9104323931707,
+    "y_m": 302.83474051717457,
+    "anomaly_nt": 19.02977198735607,
+    "battery_v": 24.42311712530734,
+    "candidate_id": "ASV-1-2192",
+    "note": "False positive rejected upon re-measurement"
+  }
+]

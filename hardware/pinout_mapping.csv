@@ -1,0 +1,19 @@
+Source_Device,Source_Pin_Port,Signal_Type,Destination_Device,Destination_Pin_Port,Voltage_Level,Notes
+6S_LiPo_22.2V_20Ah,XT90_Main_Out,Power_VBAT,KillSwitch_60A_Fuse,Input,22.2V,Main battery protection
+KillSwitch_60A_Fuse,Output,Power_VBAT,PDB_PowerModule,VBAT_In,22.2V,Voltage & current sensing
+PDB_PowerModule,ESC_L_Pad,Power_VBAT,Marine_ESC_Left,BAT_Pos_Neg,22.2V,High-current propulsion rail
+PDB_PowerModule,ESC_R_Pad,Power_VBAT,Marine_ESC_Right,BAT_Pos_Neg,22.2V,High-current propulsion rail
+PDB_PowerModule,Reg_In,Power_VBAT,Buck_5V_5A,VIN,22.2V,Logic power step-down
+Buck_5V_5A,VOUT_5V,Power_5V,Raspberry_Pi_5,5V_GPIO_USBC,5.1V,Companion compute supply
+PDB_PowerModule,PM_6Pin,Power_5V_Analog,Pixhawk_FC,POWER1,5.0V,Provides VBAT/Curr ADC telemetry
+Raspberry_Pi_5,3V3_LDO_Out,Power_3V3,PNI_RM3100,VCC,3.3V,Low-noise sensor supply
+Raspberry_Pi_5,3V3_LDO_Out,Power_3V3,LoRa_Module,VCC,3.3V,Long-range RF supply
+Pixhawk_FC,TELEM2_TX_RX,UART_MAVLink,Raspberry_Pi_5,GPIO15_RX_GPIO14_TX,3.3V,921600 bps bidirectional MAVLink
+Pixhawk_FC,MAIN_OUT_1,PWM_50Hz,Marine_ESC_Left,Signal_GND,3.3V_PWM,1100-1900 us differential thrust
+Pixhawk_FC,MAIN_OUT_3,PWM_50Hz,Marine_ESC_Right,Signal_GND,3.3V_PWM,1100-1900 us differential thrust
+Pixhawk_FC,GPS1_UART_I2C,UART_I2C,GPS_Compass_Mast,TX_RX_SDA_SCL,5V/3.3V,Position & external heading
+Raspberry_Pi_5,SPI0_MOSI_MISO_SCLK_CE0,SPI,PNI_RM3100,MOSI_MISO_SCLK_SSN,3.3V,Shielded twisted pair to bow boom
+Raspberry_Pi_5,GPIO25,Digital_Input,PNI_RM3100,DRDY,3.3V,Data-ready interrupt
+Raspberry_Pi_5,SPI1_or_UART2,SPI_UART,LoRa_Module,MOSI_MISO_NSS_DIO0,3.3V,Inter-ASV & GCS packet telemetry
+Marine_ESC_Left,3Phase_UVW,AC_BLDC,BLDC_Thruster_Left,UVW_Leads,22.2V_PWM,Port pontoon thruster
+Marine_ESC_Right,3Phase_UVW,AC_BLDC,BLDC_Thruster_Right,UVW_Leads,22.2V_PWM,Starboard pontoon thruster

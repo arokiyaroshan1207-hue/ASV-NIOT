@@ -1,0 +1,32 @@
+{
+  "project": "MAATAS Cooperative Multi-ASV System (NIOT NSCOT 2026)",
+  "team_id": "NSCP/2026/REG/0056",
+  "search_area_m2": 1000000.0,
+  "num_asvs": 3,
+  "nominal_fleet_distance_m": 21050.0,
+  "nominal_full_coverage_time_min": 97.45,
+  "simulated_time_to_confirm_s": 2191.0,
+  "total_simulated_duration_s": 2312.0,
+  "target_true_xy_m": [
+    495.0,
+    285.0
+  ],
+  "target_confirmed_xy_m": [
+    503.21,
+    302.22
+  ],
+  "localization_error_m": 19.08,
+  "peak_confirmed_anomaly_nt": 29.12,
+  "false_positives_rejected": 4,
+  "lora_packets_exchanged": 11,
+  "per_asv_distance_m": {
+    "ASV-1": 2865.0,
+    "ASV-2": 2785.5,
+    "ASV-3": 2864.1
+  },
+  "final_battery_v": {
+    "ASV-1": 24.314,
+    "ASV-2": 24.387,
+    "ASV-3": 24.315
+  }
+}
